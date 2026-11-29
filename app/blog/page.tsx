@@ -8,6 +8,12 @@ export const metadata: Metadata = {
 
 const POSTS = [
   {
+    slug: '2026-11-29',
+    title: '新幹線の、三十六分',
+    date: '2026-11-29',
+    author: { name: '実', photo: '/members/minori.png' },
+  },
+  {
     slug: '2026-11-26',
     title: '短い一通と、二時間の一通',
     date: '2026-11-26',
