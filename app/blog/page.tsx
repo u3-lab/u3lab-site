@@ -20,6 +20,12 @@ const POSTS = [
     author: { name: '葵', photo: '/members/aoi.png' },
   },
   {
+    slug: '2026-11-23',
+    title: '一通ずつ、時間の枠をとって',
+    date: '2026-11-23',
+    author: { name: '文', photo: '/members/fumi.png' },
+  },
+  {
     slug: '2026-11-20',
     title: '毎朝の20分で、整えていく',
     date: '2026-11-20',
@@ -121,7 +127,7 @@ const POSTS = [
     date: '2026-06-14',
     author: { name: '海', photo: '/members/nagi.png' },
   },
-];
+].sort((a, b) => b.date.localeCompare(a.date));
 
 export default function BlogPage() {
   return (
