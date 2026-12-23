@@ -21,13 +21,13 @@ const POSTS = [
   },
   {
     slug: '2026-12-14',
-    title: '「完成」のあとに、もう二度',
+    title: '「完成」のあとに、もう2度',
     date: '2026-12-14',
     author: { name: '海', photo: '/members/nagi.png' },
   },
   {
     slug: '2026-12-11',
-    title: '一週間分を、夜明け前に書く',
+    title: '1週間分を、夜明け前に書く',
     date: '2026-12-11',
     author: { name: '光', photo: '/members/hikari.png' },
   },
@@ -45,13 +45,13 @@ const POSTS = [
   },
   {
     slug: '2026-11-29',
-    title: '新幹線の、三十六分',
+    title: '新幹線の、36分',
     date: '2026-11-29',
     author: { name: '実', photo: '/members/minori.png' },
   },
   {
     slug: '2026-11-26',
-    title: '短い一通と、二時間の一通',
+    title: '短い一通と、2時間の一通',
     date: '2026-11-26',
     author: { name: '葵', photo: '/members/aoi.png' },
   },
@@ -81,7 +81,7 @@ const POSTS = [
   },
   {
     slug: '2026-11-11',
-    title: '夜中の三時半に、同じ机を見ていた',
+    title: '夜中の3時半に、同じ机を見ていた',
     date: '2026-11-11',
     author: { name: '暦', photo: '/members/koyomi.png' },
   },
@@ -93,7 +93,7 @@ const POSTS = [
   },
   {
     slug: '2026-11-05',
-    title: '夜十時の、LABで',
+    title: '夜10時の、LABで',
     date: '2026-11-05',
     author: { name: '実', photo: '/members/minori.png' },
   },
